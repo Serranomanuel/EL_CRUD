@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crud</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div id="root">
+    <h1>Gestión de Usuarios</h1>
+    <form>
+      <input type="hidden" id="identificador">
+      <div>
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre">
+      </div>
+      <div>
+        <label for="documento">Documento</label>
+        <input type="text" id="documento">
+      </div>
+      <button type="submit">Enviar</button>
+    </form>
+    <div id="listado">
+
+    </div>
+  </div>
+  <script src="app.js" type="module"></script>
+</body>
+
+</html>
